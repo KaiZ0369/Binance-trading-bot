@@ -47,7 +47,7 @@ Binance/
 ### 2. Clone and install dependencies
 
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/KaiZ0369/Binance-trading-bot.git>
 cd Binance
 uv sync
 ```
